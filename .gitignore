@@ -1,4 +1,6 @@
 .DS_Store
-/.next
-/node_modules
-/.env
+.next/
+node_modules/
+.env/
+tsconfig.tsbuildinfo
+out/

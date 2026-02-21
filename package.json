@@ -6,7 +6,7 @@
   "scripts": {
     "build": "npm run prep",
     "prep": "npm run exp && node out.js",
-    "exp": "next build && next export",
+    "exp": "next build",
     "run": "next start",
     "dev": "next dev"
   },
@@ -15,8 +15,17 @@
   "license": "ISC",
   "dependencies": {
     "glob": "^10.2.3",
-    "next": "^13.4.1",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "next": "^16.1.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.0",
+    "@types/node": "^25.3.0",
+    "@types/react": "^19.2.14",
+    "autoprefixer": "^10.4.24",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.2.0",
+    "typescript": "^5.9.3"
   }
 }
